@@ -28,4 +28,4 @@ A way of teaching that feels like working inside the real program, one small cle
 
 ## Credit
 
-If you share or adapt this method, please keep the name **HSCEW MINDSET** and credit the originator, Abo Abdo (github.com/aboabdo89q89).
+This method is free to use (CC BY 4.0). No permission needed, just mention that it comes from Abo Abdo (HSCEW MINDSET).
