@@ -2,6 +2,7 @@
 
 **Version:** 1.0
 **Date:** 2026-12-06
+**License:** CC BY 4.0. Free to use, copy and change for any purpose, with no permission needed. Just credit "Abo Abdo".
 **Originator:** Abo Abdo (concept and requirements), written up with Claude (Anthropic)
 **Keyword for search:** `HSCEW MINDSET`
 
@@ -149,6 +150,8 @@ My language: [LANGUAGE].
 
 ---
 
-## 9. Attribution
+## 9. Use and sharing
 
-If you share or adapt this method, please keep the name **HSCEW MINDSET** and credit the originator, Abo Abdo.
+This method is free for everyone, under the Creative Commons Attribution 4.0 license (CC BY 4.0).
+You do not need permission. Use it, copy it, change it, translate it, teach with it, or build on it, for any purpose, including commercial use.
+The only condition: mention that the method comes from **Abo Abdo** (HSCEW MINDSET). One short line is enough. A link or any other detail is not required.
